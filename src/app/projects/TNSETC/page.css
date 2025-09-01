@@ -1,0 +1,22 @@
+.skillShiftIcon{
+  border-radius: 18px;
+  background: linear-gradient(0deg, #287BEE 0%, #77B0FF 100%);
+  box-shadow: 0px 4px 14px 0px #BCD8FF;
+  width: 60px;
+  height: 60px;
+  align-items: center;
+  aspect-ratio: 1/1;
+}
+.light-gray-box{
+  border-radius: 16px;
+  background: #F8F8F8;
+}
+.tnstc-project-icon{
+  border-radius: 18px;
+  background: #1E60ED !important;
+  box-shadow: 0px 4px 14px 0px #BCD8FF;
+  width: 60px;
+  height: 60px;
+  align-items: center;
+  aspect-ratio: 1/1;
+}

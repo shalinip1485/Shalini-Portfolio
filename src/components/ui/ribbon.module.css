@@ -1,0 +1,103 @@
+.ribbon {
+  display: flex;
+  padding: 25px 70px;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  align-self: stretch;
+  background: #202020;
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Add flex to rfm-child for react-fast-marquee */
+.rfm-child {
+  display: flex !important;
+  align-items: center;
+}
+
+.ribbonItem {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.ribbonText {
+  color: #fff;
+  font-size: 2rem;
+  font-weight: 400;
+  margin: 0 40px;
+  white-space: nowrap;
+}
+
+.ribbonSvg {
+  width: 50px;
+  height: 50px;
+  margin: 0 40px;
+  animation: rotateSvg 12s linear infinite;
+  flex-shrink: 0;
+}
+
+@keyframes rotateSvg {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.ribbon::before,
+.ribbon::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  width: 70px;
+  height: 100%;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.ribbon::before {
+  left: 0;
+  background: linear-gradient(to right, #202020 80%, transparent 100%);
+}
+
+.ribbon::after {
+  right: 0;
+  background: linear-gradient(to left, #202020 80%, transparent 100%);
+}
+
+@media (max-width: 768px) {
+  .ribbon {
+    padding: 25px 20px; /* Adjust padding for mobile */
+  }
+  .ribbon::before,
+  .ribbon::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    width: 40px;
+    height: 100%;
+    z-index: 2;
+    pointer-events: none;
+}
+.ribbonSvg {
+  width: 30px;
+  height: 30px;
+  margin: 0 30px;
+  animation: rotateSvg 12s linear infinite;
+  flex-shrink: 0;
+}
+.ribbonItem {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.ribbonText {
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 400;
+  /* margin: 0 20px; */
+  white-space: nowrap;
+}
+
+}

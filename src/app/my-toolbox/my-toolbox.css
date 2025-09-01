@@ -1,0 +1,16 @@
+.toolbox {
+  padding: 2rem;
+} 
+.gray-bg{
+  background: #F8F8F8;
+}
+.text-gray{
+  color: #919191;
+}
+
+@media (min-width: 1024px) {
+  .me-4 {
+    width: 80px; /* Increased width for large devices */
+    height: 80px; /* Increased height for large devices */
+  }
+}

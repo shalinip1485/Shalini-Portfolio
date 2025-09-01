@@ -1,0 +1,52 @@
+
+.book-a-call {
+  display: flex;
+  padding: 8px 8px 8px 32px;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  border-radius: 100px;
+  background: #07beb8;
+  color: #fff;
+  font-size: 1.125rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s;
+  position: relative;
+}
+.cta-section{
+  background-color: #0B0B0B;
+}
+.book-a-call .arrowCircle {
+  display: flex;
+  width: 53px !important;
+  height: 53px !important;
+  padding: 14.5px 14px 14.5px 15px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 100px;
+  background: #FFF;
+  position: relative;
+  transition: transform 0.3s;
+}
+
+.book-a-call .arrow {
+  width: 16px;
+  height: 16px;
+  display: block;
+  transform: rotate(-45deg);
+  transition: transform 0.3s;
+}
+
+.book-a-call:hover .arrow {
+  transform: rotate(0deg);
+}
+
+.book-a-call .arrowCircle svg {
+  transition: transform 0.3s cubic-bezier(0.4,0,0.2,1);
+  transform: rotate(0deg);
+}
+
+.book-a-call:hover .arrowCircle svg {
+  transform: rotate(45deg);
+}
